@@ -1,0 +1,13 @@
+.hero {
+    height: 10vh;
+    background: url('https://via.placeholder.com/1200x600') no-repeat center center/cover;
+}
+
+.hero h1 {
+    font-size: 3rem;
+    font-weight: bold;
+}
+
+.hero p {
+    font-size: 1.2rem;
+}
